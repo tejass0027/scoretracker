@@ -2,6 +2,8 @@
 
 **Live scoring and tournament tables for 14 sports, in one app.**
 
+**Open the app:** https://tejass0027.github.io/scoretracker/
+
 ScoreTracker is a scoreboard for local matches, college fests, and club tournaments. Keep score live during a game, then run a full round-robin league with fixtures and an automatically updated points table.
 
 ## Sports covered
